@@ -364,8 +364,7 @@ FodyWeavers.xsd
 # Generated runtime cache
 asset/cache/
 
-# EXE folder - exclude duplicated asset/lib/shader subfolders (already tracked in root)
-EXE/asset/
+# EXE folder - exclude non-runtime subfolders
 EXE/assimp/
 EXE/h_cpp/
 EXE/shader/
