@@ -370,8 +370,5 @@ EXE/h_cpp/
 EXE/shader/
 EXE/*.pdb
 
-# Compiled shader objects (auto-generated from .hlsl at build time)
-*.cso
-
 # ImGui runtime config
 imgui.ini
