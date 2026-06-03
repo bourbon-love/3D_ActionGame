@@ -2,6 +2,8 @@
 
 A 3D hack-and-slash action RPG built with C++ and DirectX 11, featuring a flying-sword combat system, multi-phase boss fights, and a quadrant-based arena progression system.
 
+![Gameplay Screenshot](BattleScreen.png)
+
 > **Demo video:** <https://youtu.be/9BKswS41NkY>  
 > **Build:** Visual Studio 2022 · DirectX 11 · C++20 · Windows
 
