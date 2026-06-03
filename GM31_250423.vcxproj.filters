@@ -1,0 +1,707 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="shader">
+      <UniqueIdentifier>{aa1735c8-ac52-4cd9-99dc-92ea5195e95c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MapFramework">
+      <UniqueIdentifier>{26572a04-1eca-446e-893f-6a23dd792b49}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Collision">
+      <UniqueIdentifier>{7931f392-d370-43de-88cb-cf4c528e190b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="FlyingSword">
+      <UniqueIdentifier>{1370f501-2356-44e6-93b9-e75b9a09fabe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Enemy">
+      <UniqueIdentifier>{4f4275fc-6dea-446c-ba86-602e2bc811f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Animation">
+      <UniqueIdentifier>{bc432779-dd19-4a26-827e-33ac307e78b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Combat">
+      <UniqueIdentifier>{ba9664c6-190e-49d5-a4b5-191e52e15c25}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TerrainObj">
+      <UniqueIdentifier>{528fee5c-9996-4f74-915a-564fe33884f2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scene">
+      <UniqueIdentifier>{47aa46c8-cf80-42cd-8481-e49413eed3c0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI">
+      <UniqueIdentifier>{428c0845-383d-46fd-a38d-1a4984115967}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Framework">
+      <UniqueIdentifier>{210e1676-c48a-4a99-9334-6f888e3a6772}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="BossCombat">
+      <UniqueIdentifier>{6f8a2642-d1cc-4c16-bebd-ba9151f8adfa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Imgui">
+      <UniqueIdentifier>{5429ea7c-a85c-4d24-a892-1e097527ffa1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Source\Collision\ArcCollider.cpp">
+      <Filter>Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Collision\BoxCollider.cpp">
+      <Filter>Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Collision\Collider.cpp">
+      <Filter>Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Collision\ColliderLineRenderer.cpp">
+      <Filter>Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Collision\ColliderManager.cpp">
+      <Filter>Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Collision\SphereCollider.cpp">
+      <Filter>Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Animation\AnimationBlendController.cpp">
+      <Filter>Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Animation\AnimationModel.cpp">
+      <Filter>Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Animation\CombatAnimationManager.cpp">
+      <Filter>Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Combat\AttackSystem.cpp">
+      <Filter>Combat</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Combat\CameraShake.cpp">
+      <Filter>Combat</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Combat\HitPause.cpp">
+      <Filter>Combat</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Combat\PlayerCombatHandler.cpp">
+      <Filter>Combat</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Combat\SkillSystem.cpp">
+      <Filter>Combat</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Enemy\BossEnemy.cpp">
+      <Filter>Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Enemy\EliteEnemy.cpp">
+      <Filter>Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Enemy\Enemy.cpp">
+      <Filter>Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Enemy\EnemyManager.cpp">
+      <Filter>Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Enemy\EnemyModelManager.cpp">
+      <Filter>Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\FrameWork\Audio.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\FrameWork\Bullet.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\FrameWork\Camera.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\FrameWork\Explosion.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\FrameWork\Game.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\FrameWork\GameManager.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\FrameWork\Input.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\FrameWork\InputBufferSystem.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\FrameWork\Main.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\FrameWork\Manager.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\FrameWork\ModelRenderer.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\FrameWork\Particle.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\FrameWork\Pch.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\FrameWork\Player.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\FrameWork\Polygon.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\FrameWork\PolygonFilter.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\FrameWork\Renderer.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\FrameWork\Texture.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\MapFramework\AreaManager.cpp">
+      <Filter>MapFramework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\MapFramework\AreaWall.cpp">
+      <Filter>MapFramework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\MapFramework\MeshField.cpp">
+      <Filter>MapFramework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\MapFramework\Terrain.cpp">
+      <Filter>MapFramework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\MapFramework\TerrainCollider.cpp">
+      <Filter>MapFramework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\MapFramework\TerrainPreloader.cpp">
+      <Filter>MapFramework</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene\FadeManager.cpp">
+      <Filter>Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene\Result.cpp">
+      <Filter>Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene\Scene.cpp">
+      <Filter>Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene\SplashScene.cpp">
+      <Filter>Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene\StoryScene.cpp">
+      <Filter>Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene\Title.cpp">
+      <Filter>Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene\TitleBackGround.cpp">
+      <Filter>Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene\TitleController.cpp">
+      <Filter>Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\TerrainOBJ\MonkeyFace.cpp">
+      <Filter>TerrainObj</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\TerrainOBJ\PickItem.cpp">
+      <Filter>TerrainObj</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\TerrainOBJ\Rock.cpp">
+      <Filter>TerrainObj</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\TerrainOBJ\Shadow.cpp">
+      <Filter>TerrainObj</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\TerrainOBJ\ShadowVolume.cpp">
+      <Filter>TerrainObj</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\TerrainOBJ\SkyDome.cpp">
+      <Filter>TerrainObj</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\TerrainOBJ\TestObject.cpp">
+      <Filter>TerrainObj</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\TerrainOBJ\Tree.cpp">
+      <Filter>TerrainObj</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\TerrainOBJ\TreeInstance.cpp">
+      <Filter>TerrainObj</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\TerrainOBJ\wave.cpp">
+      <Filter>TerrainObj</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\UI\BossHealthBar.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\UI\ElementDisplay.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\UI\ElementIcon.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\UI\HealthBar.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\UI\Interface.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\UI\ItemInventory.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\UI\ItemSlot.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\UI\Life.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\UI\PlayerEnergyBar.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\UI\PlayerHealthBar.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\UI\Score.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Sword\FlyingSword.cpp">
+      <Filter>FlyingSword</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Sword\SwordAnimationManager.cpp">
+      <Filter>FlyingSword</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Sword\SwordAttackSystem.cpp">
+      <Filter>FlyingSword</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Sword\SwordAura.cpp">
+      <Filter>FlyingSword</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Sword\SwordCollisionHandler.cpp">
+      <Filter>FlyingSword</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Sword\SwordEffectsManager.cpp">
+      <Filter>FlyingSword</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Sword\SwordMovementController.cpp">
+      <Filter>FlyingSword</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Sword\SwordTrail.cpp">
+      <Filter>FlyingSword</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Sword\SwordCursor.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\BossCombat\BossAttackPattern.cpp">
+      <Filter>BossCombat</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\BossCombat\AttackWarning.cpp">
+      <Filter>BossCombat</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\BossCombat\CircleWarning.cpp">
+      <Filter>BossCombat</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\BossCombat\ConeWarning.cpp">
+      <Filter>BossCombat</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\BossCombat\BossAttackSystem.cpp">
+      <Filter>BossCombat</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\BossCombat\ParryDebugIndicator.cpp">
+      <Filter>BossCombat</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Combat\DefenseSystem.cpp">
+      <Filter>Combat</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\UI\BossDefenceBar.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\BossCombat\JumpSlamAttack.cpp">
+      <Filter>BossCombat</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\imgui\imgui.cpp">
+      <Filter>Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\imgui\imgui_demo.cpp">
+      <Filter>Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\imgui\imgui_draw.cpp">
+      <Filter>Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\imgui\imgui_impl_dx11.cpp">
+      <Filter>Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\imgui\imgui_impl_win32.cpp">
+      <Filter>Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\imgui\imgui_tables.cpp">
+      <Filter>Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\imgui\imgui_widgets.cpp">
+      <Filter>Imgui</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Source\Collision\ArcCollider.h">
+      <Filter>Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Collision\BoxCollider.h">
+      <Filter>Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Collision\Collider.h">
+      <Filter>Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Collision\ColliderLineRenderer.h">
+      <Filter>Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Collision\ColliderManager.h">
+      <Filter>Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Collision\SphereCollider.h">
+      <Filter>Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Animation\AnimationBlendController.h">
+      <Filter>Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Animation\AnimationModel.h">
+      <Filter>Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Animation\CombatAnimationManager.h">
+      <Filter>Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Combat\AttackSystem.h">
+      <Filter>Combat</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Combat\CameraShake.h">
+      <Filter>Combat</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Combat\FastCombatConfig.h">
+      <Filter>Combat</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Combat\HitPause.h">
+      <Filter>Combat</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Combat\PlayerCombatHandler.h">
+      <Filter>Combat</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Combat\SkillSystem.h">
+      <Filter>Combat</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Enemy\BossEnemy.h">
+      <Filter>Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Enemy\EliteEnemy.h">
+      <Filter>Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Enemy\Enemy.h">
+      <Filter>Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Enemy\EnemyConfig.h">
+      <Filter>Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Enemy\EnemyManager.h">
+      <Filter>Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Enemy\EnemyModelManager.h">
+      <Filter>Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\Audio.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\Bullet.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\Camera.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\Component.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\Explosion.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\Game.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\GameManager.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\GameObject.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\Input.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\InputBufferSystem.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\Main.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\Manager.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\ModelRenderer.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\Particle.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\Player.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\Polygon.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\PolygonFilter.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\Renderer.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\Texture.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\FrameWork\Vector3.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\MapFramework\AreaConfig.h">
+      <Filter>MapFramework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\MapFramework\AreaManager.h">
+      <Filter>MapFramework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\MapFramework\AreaWall.h">
+      <Filter>MapFramework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\MapFramework\MeshField.h">
+      <Filter>MapFramework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\MapFramework\Terrain.h">
+      <Filter>MapFramework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\MapFramework\TerrainCollider.h">
+      <Filter>MapFramework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\MapFramework\TerrainPreloader.h">
+      <Filter>MapFramework</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene\FadeManager.h">
+      <Filter>Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene\Result.h">
+      <Filter>Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene\Scene.h">
+      <Filter>Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene\SplashScene.h">
+      <Filter>Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene\StoryScene.h">
+      <Filter>Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene\Title.h">
+      <Filter>Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene\TitleBackGround.h">
+      <Filter>Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene\TitleController.h">
+      <Filter>Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\TerrainOBJ\MonkeyFace.h">
+      <Filter>TerrainObj</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\TerrainOBJ\PickItem.h">
+      <Filter>TerrainObj</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\TerrainOBJ\Rock.h">
+      <Filter>TerrainObj</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\TerrainOBJ\Shadow.h">
+      <Filter>TerrainObj</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\TerrainOBJ\ShadowVolume.h">
+      <Filter>TerrainObj</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\TerrainOBJ\SkyDome.h">
+      <Filter>TerrainObj</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\TerrainOBJ\TestObject.h">
+      <Filter>TerrainObj</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\TerrainOBJ\Tree.h">
+      <Filter>TerrainObj</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\TerrainOBJ\TreeInstance.h">
+      <Filter>TerrainObj</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\TerrainOBJ\wave.h">
+      <Filter>TerrainObj</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\UI\BossHealthBar.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\UI\ElementDisplay.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\UI\ElementIcon.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\UI\HealthBar.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\UI\Interface.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\UI\ItemInventory.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\UI\ItemSlot.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\UI\Life.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\UI\PlayerEnergyBar.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\UI\PlayerHealthBar.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\UI\Score.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Sword\FlyingSword.h">
+      <Filter>FlyingSword</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Sword\SwordAnimationManager.h">
+      <Filter>FlyingSword</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Sword\SwordAttackSystem.h">
+      <Filter>FlyingSword</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Sword\SwordAura.h">
+      <Filter>FlyingSword</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Sword\SwordCollisionHandler.h">
+      <Filter>FlyingSword</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Sword\SwordEffectsManager.h">
+      <Filter>FlyingSword</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Sword\SwordMovementController.h">
+      <Filter>FlyingSword</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Sword\SwordTrail.h">
+      <Filter>FlyingSword</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Combat\Combatconfig.h">
+      <Filter>Combat</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Sword\SwordCursor.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\BossCombat\BossAttackPattern.h">
+      <Filter>BossCombat</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\BossCombat\AttackWarning.h">
+      <Filter>BossCombat</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\BossCombat\BossAttackSystem.h">
+      <Filter>BossCombat</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\BossCombat\CircleWarning.h">
+      <Filter>BossCombat</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\BossCombat\ConeWarning.h">
+      <Filter>BossCombat</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\BossCombat\ParryDebugIndicator.h">
+      <Filter>BossCombat</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Combat\DefenseSystem.h">
+      <Filter>Combat</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\UI\BossDefenceBar.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\BossCombat\JumpSlamAttack.h">
+      <Filter>BossCombat</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\imgui\imconfig.h">
+      <Filter>Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\imgui\imgui.h">
+      <Filter>Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\imgui\imgui_impl_dx11.h">
+      <Filter>Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\imgui\imgui_impl_win32.h">
+      <Filter>Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\imgui\imgui_internal.h">
+      <Filter>Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\imgui\imstb_rectpack.h">
+      <Filter>Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\imgui\imstb_textedit.h">
+      <Filter>Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\imgui\imstb_truetype.h">
+      <Filter>Imgui</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="shader\unlitTextureVS.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
+    <FxCompile Include="shader\unlitTexturePS.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
+    <FxCompile Include="shader\common.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
+    <FxCompile Include="shader\vertexDirectionLightingPS.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
+    <FxCompile Include="shader\vertexDirectionLightingVS.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
+    <FxCompile Include="shader\fieldPS.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
+    <FxCompile Include="shader\fieldVS.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
+    <FxCompile Include="shader\BoneAnimationVS.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
+    <FxCompile Include="shader\BoneAnimationPS.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
+    <FxCompile Include="shader\wavePS.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
+    <FxCompile Include="shader\waveVS.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
+    <FxCompile Include="shader\envMapPS.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
+    <FxCompile Include="shader\envMapVS.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
+    <FxCompile Include="shader\TreePS.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
+    <FxCompile Include="shader\TreeVS.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
+    <FxCompile Include="shader\FilterVS.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
+    <FxCompile Include="shader\TitleVS.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
+    <FxCompile Include="shader\TitlePS.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
+  </ItemGroup>
+</Project>
