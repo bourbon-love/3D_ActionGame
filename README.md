@@ -1,118 +1,120 @@
-# 3D Action RPG — DirectX 11
+# 3D アクション RPG — DirectX 11
 
-A 3D hack-and-slash action RPG built with C++ and DirectX 11, featuring a flying-sword combat system, multi-phase boss fights, and a quadrant-based arena progression system.
+**日本語** | [English](README.en.md)
 
-![Gameplay Screenshot](BattleScreen.png)
+C++ と DirectX 11 で制作した 3D ハック＆スラッシュのアクション RPG です。飛剣による戦闘システム、複数フェーズのボス戦、エリア（象限）ごとに進行するステージ構成が特徴です。
 
-> **Demo video:** <https://youtu.be/9BKswS41NkY>  
-> **Build:** Visual Studio 2022 · DirectX 11 · C++20 · Windows
+![ゲームプレイ画面](BattleScreen.png)
 
----
-
-## Gameplay Overview
-
-The player controls a sword-wielding character through four combat quadrants. Each quadrant escalates through a normal enemy wave → elite wave → boss fight before unlocking the next area. Combat revolves around an energy-managed sword system with combo attacks, a parry mechanic, and an ultimate skill.
+> **デモ動画：** <https://youtu.be/9BKswS41NkY>  
+> **ビルド環境：** Visual Studio 2022 · DirectX 11 · C++20 · Windows
 
 ---
 
-## Key Features
+## ゲーム概要
 
-### Combat System
-- **Flying sword mechanics** — mouse-aimed blade with directional cursor tracking
-- **Combo system** — Thrust, Uppercut, Sweep, Circle Sweep chained from directional inputs
-- **Ultimate skill: 万剣斉発** — launches a multi-sword barrage, consuming 50 energy
-- **Parry system** — timed defense window with visual indicator and boss defense-break mechanic
-- **Hit pause & camera shake** — per-hit feedback tuned per attack type
-- **Energy management** — regenerates at 20/sec; attacks (10), shoot (15), dash (20), ultimate (50)
+プレイヤーは剣を操るキャラクターを動かし、4 つの戦闘エリアを攻略します。各エリアでは通常の敵ウェーブ → エリートウェーブ → ボス戦と段階的に難易度が上がり、クリアすると次のエリアが解放されます。戦闘はエネルギーを管理しながら剣を操るシステムを中心に、コンボ攻撃、パリィ、必殺技で構成されています。
 
-### Enemy & Boss AI
-- Three enemy tiers: Normal → Elite → Boss, each with distinct AI state machines (IDLE / PATROL / CHASE / COMBAT / ATTACK / DEATH)
-- **Boss system** — 3-phase fight with unique attack patterns per phase, attack warnings (cone and circle AoEs), defense bar, and parry windows
-- Guardian enemies that lock areas until defeated
+---
 
-### Animation
-- Skeletal animation via Assimp with a **blend controller** for smooth transition between locomotion and combat clips
-- Separate animation sets for player, enemies, elite, and boss
+## 主な機能
 
-### Rendering Pipeline
-- Two-pass rendering with 5 draw layers
-- Bone-animation vertex shader (HLSL)
-- Shadow volume rendering
-- Sky dome, terrain with binary preloading, wave simulation shader
-- Sword trail and particle effects
+### 戦闘システム
+- **飛剣の操作** — マウスで狙いを定め、カーソルの方向を追従する剣
+- **コンボシステム** — 方向入力から突き、斬り上げ、薙ぎ払い、回転斬りをつなげる
+- **必殺技：万剣斉発** — エネルギーを 50 消費し、多数の剣を一斉に放つ
+- **パリィシステム** — タイミングを合わせて防御する受付時間。視覚的なインジケーターと、ボスの防御を崩す仕組みあり
+- **ヒットストップとカメラシェイク** — 攻撃の種類ごとに調整したヒット時の手応え
+- **エネルギー管理** — 毎秒 20 回復。攻撃（10）、射出（15）、ダッシュ（20）、必殺技（50）
 
-### Other Systems
-| System | Description |
+### 敵とボスの AI
+- 通常 → エリート → ボスの 3 段階の敵。それぞれ独自の AI ステートマシン（IDLE / PATROL / CHASE / COMBAT / ATTACK / DEATH）を持つ
+- **ボスシステム** — フェーズごとに異なる攻撃パターンを持つ 3 フェーズのボス戦。攻撃予告（扇形・円形の範囲攻撃）、防御ゲージ、パリィの受付時間
+- 倒すまでエリアを封鎖するガーディアン敵
+
+### アニメーション
+- Assimp によるスケルタルアニメーション。**ブレンドコントローラー** で移動と戦闘のクリップを滑らかに遷移
+- プレイヤー、通常敵、エリート、ボスでそれぞれ別のアニメーションセット
+
+### 描画パイプライン
+- 5 つの描画レイヤーによる 2 パスレンダリング
+- ボーンアニメーション用の頂点シェーダー（HLSL）
+- シャドウボリュームによる影の描画
+- スカイドーム、バイナリ事前読み込みによる地形、波のシミュレーションシェーダー
+- 剣の軌跡とパーティクルエフェクト
+
+### その他のシステム
+| システム | 内容 |
 |---|---|
-| Collision | Sphere, Box, Arc colliders with a central manager and debug line renderer |
-| Area Management | Quadrant-based zone system with configurable wave spawning delays |
-| Five Elements (五行) | Elemental ability switching with element display UI |
-| Inventory | Item slots with consumable (葫芦) usage |
-| Audio | BGM system with boss-specific music track switching |
-| ImGui | In-editor debug tools for parry, collider visualization |
+| 当たり判定 | 球・箱・扇形のコライダー、一元管理するマネージャー、デバッグ用のライン描画 |
+| エリア管理 | 象限ベースのゾーンシステム。ウェーブの出現間隔を設定可能 |
+| 五行 | 属性能力の切り替えと属性表示 UI |
+| インベントリ | アイテムスロットと消耗品（葫芦）の使用 |
+| オーディオ | ボス専用の曲に切り替わる BGM システム |
+| ImGui | パリィやコライダーの可視化などのデバッグツール |
 
 ---
 
-## Controls
+## 操作方法
 
-| Input | Action |
+| 入力 | 操作 |
 |---|---|
-| `W / A / S / D` | Move |
-| Double-tap direction | Dash (costs 20 energy) |
-| Mouse | Aim sword cursor |
-| Left Mouse Button | Attack / Combo |
-| Parry timing | Block boss attack window |
-| Ultimate key | 万剣斉発 (costs 50 energy) |
-| `ESC` | Exit |
-| `Enter` | Confirm / Scene transition |
+| `W / A / S / D` | 移動 |
+| 方向キーを 2 回押し | ダッシュ（エネルギー 20 消費） |
+| マウス | 剣のカーソルで狙う |
+| 左クリック | 攻撃 / コンボ |
+| パリィのタイミング | ボスの攻撃を受け止める |
+| 必殺技キー | 万剣斉発（エネルギー 50 消費） |
+| `ESC` | 終了 |
+| `Enter` | 決定 / シーン遷移 |
 
 ---
 
-## Tech Stack
+## 技術スタック
 
-- **Language:** C++20  
-- **Graphics API:** DirectX 11  
-- **Shaders:** HLSL (bone animation, terrain, wave, unlit, env-map, filter post-process)  
-- **3D Model Loading:** Assimp  
-- **Debug UI:** Dear ImGui  
-- **Build:** Visual Studio 2022 (v143 toolset), Win32/x64
+- **言語：** C++20  
+- **グラフィックス API：** DirectX 11  
+- **シェーダー：** HLSL（ボーンアニメーション、地形、波、Unlit、環境マップ、フィルター系ポストプロセス）  
+- **3D モデル読み込み：** Assimp  
+- **デバッグ UI：** Dear ImGui  
+- **ビルド：** Visual Studio 2022（v143 ツールセット）、Win32/x64
 
 ---
 
-## Build Instructions
+## ビルド方法
 
-**Requirements**
+**必要環境**
 - Windows 10/11
-- Visual Studio 2022 with "Desktop development with C++" workload
+- Visual Studio 2022（「C++ によるデスクトップ開発」ワークロード）
 
-**Steps**
-1. Clone the repository
-2. Open `GM31_250423.sln` in Visual Studio 2022
-3. Set configuration to **Release x64**
-4. Build → Build Solution (`Ctrl+Shift+B`)
-5. Run the `.exe` from the project root (must be next to `asset/` and `shader/`)
+**手順**
+1. リポジトリをクローンする
+2. Visual Studio 2022 で `GM31_250423.sln` を開く
+3. 構成を **Release x64** にする
+4. ビルド → ソリューションのビルド（`Ctrl+Shift+B`）
+5. プロジェクトのルートから `.exe` を実行する（`asset/` と `shader/` と同じ階層に置く必要があります）
 
-> Pre-built Assimp and DirectXTex binaries are included in the repository.
+> ビルド済みの Assimp と DirectXTex のバイナリはリポジトリに含まれています。
 
 ---
 
-## Project Structure
+## プロジェクト構成
 
 ```
 Source/
-├── FrameWork/       Core loop, input, camera, player, renderer
-├── Combat/          CombatController, attack/defense systems, hit-pause
-├── BossCombat/      Boss attack patterns, AoE warnings, parry indicator
-├── Sword/           Flying sword movement, trails, collision, effects
-├── Enemy/           Enemy base, Elite, Boss, EnemyManager, animation
-├── Animation/       Skeletal blend controller, combat animation manager
-├── Collision/       Sphere / Box / Arc colliders, ColliderManager
-├── MapFramework/    Terrain, area zones, walls, binary preloader
-├── TerrainOBJ/      SkyDome, trees, rocks, shadows, wave objects
-├── UI/              Health/energy/boss bars, inventory, score, elements
-├── Scene/           Splash, Title, Story, Game, Result scene management
-├── imgui/           Dear ImGui (debug)
-└── assimp/          Assimp headers
-shader/              HLSL source files
-asset/               Models (FBX), textures, audio (WAV)
+├── FrameWork/       コアループ、入力、カメラ、プレイヤー、レンダラー
+├── Combat/          CombatController、攻撃・防御システム、ヒットストップ
+├── BossCombat/      ボスの攻撃パターン、範囲攻撃の予告、パリィのインジケーター
+├── Sword/           飛剣の移動、軌跡、当たり判定、エフェクト
+├── Enemy/           敵の基底クラス、エリート、ボス、EnemyManager、アニメーション
+├── Animation/       スケルタルのブレンドコントローラー、戦闘アニメーション管理
+├── Collision/       球 / 箱 / 扇形のコライダー、ColliderManager
+├── MapFramework/    地形、エリアのゾーン、壁、バイナリの事前読み込み
+├── TerrainOBJ/      スカイドーム、木、岩、影、波のオブジェクト
+├── UI/              HP・エネルギー・ボスのゲージ、インベントリ、スコア、属性
+├── Scene/           スプラッシュ、タイトル、ストーリー、ゲーム、リザルトのシーン管理
+├── imgui/           Dear ImGui（デバッグ用）
+└── assimp/          Assimp のヘッダー
+shader/              HLSL のソースファイル
+asset/               モデル（FBX）、テクスチャ、オーディオ（WAV）
 ```
